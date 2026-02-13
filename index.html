@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" id="top">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waleed Almehmadi | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a class="logo" href="#top">WA</a>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav class="menu" id="menu">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="themeToggle" class="theme-btn">🌙</button>
+    </nav>
+  </div>
+</header>
+
+<section id="about" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="badge" id="greeting">Welcome</p>
+      <h1>Hi, I’m <span class="accent">Waleed Almehmadi</span></h1>
+      <p class="subtitle">Building practical and clean software solutions.</p>
+      <p class="text">
+        I’m a software development student who enjoys creating simple and effective applications.
+        I work mainly with Java and web technologies, focusing on clean structure and user-friendly design.
+      </p>
+
+      <div class="actions">
+        <a href="#projects" class="btn">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact</a>
+      </div>
+    </div>
+
+    <div class="card highlight">
+      <h3>Skills & Focus</h3>
+      <p>Java Development</p>
+      <p>Web Design</p>
+      <p>Clean UI Structure</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <div class="container">
+    <h2>Projects</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Event Booking System (Java)</h3>
+        <p>
+          A Java-based system allowing users to browse events, reserve seats, and manage bookings
+          using object-oriented programming principles.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Restaurant Ordering Application</h3>
+        <p>
+          A restaurant ordering application where users can browse menu items,
+          select food, and place orders through a simple and clear interface.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section light">
+  <div class="container">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm" class="form">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <p id="formMessage"></p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> Waleed Almehmadi</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
